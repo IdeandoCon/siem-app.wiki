@@ -1,6 +1,5 @@
 # Welcome to the siem-app wiki!
 
-## El entorno de desarrollo
 *  `Node.Js 12.18.3`
 *  `Angular 10`
 *  `JRE 8` Construcción del apk
