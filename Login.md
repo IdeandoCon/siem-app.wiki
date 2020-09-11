@@ -1,4 +1,3 @@
-# Welcome to the login wiki!
 Es muy IMPORTANTE que tengas muy claro cómo se hacen llamadas a una API desde Angular. Si no sabes hacerlo o no lo recuerdas te recomiendo que eches un vistazo a: Servicios y llamadas HTTP en Angular
 ***
 
